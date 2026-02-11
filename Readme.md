@@ -35,19 +35,6 @@ The website deployed is the **"Big City"** professional HTML/CSS template.
 
    ## 📸 Project Gallery
 
-### Home Page
-![Big City Home Page](screenshots/home.png)
-
-### Contact Section
-![Contact Us](screenshots/contact.png)
-
-### Gallery Section
-![Site Gallery](screenshots/gallery.png)
-
-### Contact Us Section
-![Site Gallery](screenshots/contact-us.png)
-
-
 
 <h3 align="center">Project Screenshots</h3>
 
